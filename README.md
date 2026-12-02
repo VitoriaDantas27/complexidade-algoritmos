@@ -81,3 +81,14 @@ Evelyn Vitória Dantas
 - Curso: Ciência da Computação
 - Disciplina: Estrutura de Dados II
 - Ano: 2026
+
+- ## Vídeos da apresentação
+
+### Parte 1 - Apresentação teórica
+
+[Assistir ao vídeo no YouTube](https://youtu.be/QWbXSnSXIDs)
+
+### Parte 2 - Implementação e execução do código
+
+[Assistir ao vídeo no YouTube](https://youtu.be/h7ZsILtyPFs)
+
